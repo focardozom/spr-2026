@@ -1,0 +1,7 @@
+# Source files (not published)
+*.qmd
+*.scss
+.quarto/
+
+# macOS
+.DS_Store
